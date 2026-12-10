@@ -1,0 +1,1 @@
+ C:\\latianuprak\\lib\\l10n\\app_localizations_en.dart C:\\latianuprak\\lib\\l10n\\app_localizations_id.dart C:\\latianuprak\\lib\\l10n\\app_localizations.dart:  C:\\latianuprak\\l10n.yaml C:\\latianuprak\\lib\\l10n\\app_en.arb C:\\latianuprak\\lib\\l10n\\app_id.arb
